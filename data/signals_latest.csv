@@ -2,6 +2,7 @@ symbol,company,industry,price,change_pct,date,signal,score,signal_strength,techn
 360ONE,360 ONE WAM Ltd.,Financial Services,1205.0,-0.7413509060955503,2026-12-03,BUY,88.0,88.0,80.0,100.0,1.0,Relative Strength Leader,[],strata-rules-0.4.0,True,True,OK,RISK-ON
 AADHARHFC,Aadhar Housing Finance Ltd.,Financial Services,423.04998779296875,-0.727444831142865,2026-12-03,SELL,73.0,73.0,55.0,100.0,2.0,,['ADX below 15 suggests a weak or choppy trend.'],strata-rules-0.4.0,True,True,OK,RISK-ON
 AARTIIND,Aarti Industries Ltd.,Chemicals,460.6000061035156,3.3198785813830067,2026-12-03,HOLD,59.0,59.0,55.0,65.0,2.0,,"['ADX below 15 suggests a weak or choppy trend.', 'Combined heuristic score is below the current entry threshold.']",strata-rules-0.4.0,True,True,OK,RISK-ON
+AAVAS,Aavas Financiers Ltd.,Financial Services,1075.699951171875,-1.0941545311870193,2026-12-03,SELL,52.0,52.0,20.0,100.0,4.0,,['Combined heuristic score is below the current entry threshold.'],strata-rules-0.4.0,True,True,OK,RISK-ON
 ABB,ABB India Ltd.,Capital Goods,7439.0,-0.1476510067114134,2026-12-03,BUY,80.0,80.0,100.0,50.0,0.0,Trend Continuation,[],strata-rules-0.4.0,True,True,OK,RISK-ON
 ABBOTINDIA,Abbott India Ltd.,Healthcare,28470.0,4.057017543859653,2026-12-03,STRONG BUY,100.0,100.0,100.0,100.0,0.0,Breakout,[],strata-rules-0.4.0,True,True,OK,RISK-ON
 ABCAPITAL,Aditya Birla Capital Ltd.,Financial Services,411.5,-0.2907710616759762,2026-12-03,HOLD,69.3,69.3,80.0,53.333333333333336,1.0,Relative Strength Leader,['Combined heuristic score is below the current entry threshold.'],strata-rules-0.4.0,True,True,OK,RISK-ON
@@ -76,7 +77,7 @@ BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2053.89990234375,0.1902391387195
 BHARTIHEXA,Bharti Hexacom Ltd.,Telecommunication,1529.300048828125,0.6913352424568142,2026-12-03,SELL,40.0,40.0,0.0,100.0,4.0,,['Combined heuristic score is below the current entry threshold.'],strata-rules-0.4.0,True,True,OK,RISK-ON
 BHEL,Bharat Heavy Electricals Ltd.,Capital Goods,445.79998779296875,-0.15677764995101207,2026-12-03,BUY,80.0,80.0,100.0,50.0,0.0,Trend Continuation,['ADX below 15 suggests a weak or choppy trend.'],strata-rules-0.4.0,True,True,OK,RISK-ON
 BIOCON,Biocon Ltd.,Healthcare,378.79998779296875,3.7097844744609754,2026-12-03,HOLD,68.0,68.0,80.0,50.0,1.0,Relative Strength Leader,"['ADX below 15 suggests a weak or choppy trend.', 'Combined heuristic score is below the current entry threshold.']",strata-rules-0.4.0,True,True,OK,RISK-ON
-BIRET,Brookfield India Real Estate Trust,Realty,314.55999755859375,-0.7540667475590235,2026-12-02,DATA BLOCKED,,,,,,,,strata-rules-0.4.0,True,True,BLOCKED,RISK-ON
+BIRET,Brookfield India Real Estate Trust,Realty,312.3900146484375,-0.6898470647883403,2026-12-03,DATA BLOCKED,,,,,,,,strata-rules-0.4.0,True,True,BLOCKED,RISK-ON
 BLS,BLS International Services Ltd.,Consumer Services,229.0399932861328,2.304800916018057,2026-12-03,STRONG BUY,88.0,88.0,80.0,100.0,1.0,,[],strata-rules-0.4.0,True,True,OK,RISK-ON
 BLUESTARCO,Blue Star Ltd.,Consumer Durables,1760.0,1.3241220495106454,2026-12-03,STRONG BUY,94.0,94.0,100.0,85.0,0.0,Trend Continuation,[],strata-rules-0.4.0,True,True,OK,RISK-ON
 BOSCHLTD,Bosch Ltd.,Automobile and Auto Components,53415.0,-0.7340643003159286,2026-12-03,BUY,82.0,82.0,80.0,85.0,0.0,,[],strata-rules-0.4.0,True,True,OK,RISK-ON
@@ -148,7 +149,7 @@ EIHOTEL,EIH Ltd.,Consumer Services,359.0,-0.23621122387061932,2026-12-03,STRONG 
 ELECON,Elecon Engineering Co. Ltd.,Capital Goods,447.6499938964844,0.21266659133487575,2026-12-03,BUY,74.0,74.0,80.0,65.0,1.0,,['ADX below 15 suggests a weak or choppy trend.'],strata-rules-0.4.0,True,True,OK,RISK-ON
 ELGIEQUIP,Elgi Equipments Ltd.,Capital Goods,564.0,0.4541789540523533,2026-12-03,HOLD,85.0,85.0,75.0,100.0,1.0,,[],strata-rules-0.4.0,True,True,OK,RISK-ON
 EMAMILTD,Emami Ltd.,Fast Moving Consumer Goods,424.8999938964844,0.4135649356592275,2026-12-03,BUY,88.0,88.0,80.0,100.0,1.0,Relative Strength Leader,[],strata-rules-0.4.0,True,True,OK,RISK-ON
-EMBASSY,EMBASSY OFFICE PARKS REIT,Realty,422.6499938964844,0.28949083878841986,2026-12-02,DATA BLOCKED,,,,,,,,strata-rules-0.4.0,True,True,BLOCKED,RISK-ON
+EMBASSY,EMBASSY OFFICE PARKS REIT,Realty,420.7699890136719,-0.4448136543148684,2026-12-03,DATA BLOCKED,,,,,,,,strata-rules-0.4.0,True,True,BLOCKED,RISK-ON
 EMCURE,Emcure Pharmaceuticals Ltd.,Healthcare,2223.699951171875,-0.166110771935557,2026-12-03,BUY,88.0,88.0,80.0,100.0,1.0,Relative Strength Leader,[],strata-rules-0.4.0,True,True,OK,RISK-ON
 EMMVEE,Emmvee Photovoltaic Power Ltd.,Capital Goods,269.29998779296875,1.316779593957751,2026-12-03,SELL,73.0,73.0,55.0,100.0,2.0,,[],strata-rules-0.4.0,True,True,OK,RISK-ON
 ENDURANCE,Endurance Technologies Ltd.,Automobile and Auto Components,2537.5,-1.5060376544950183,2026-12-03,STRONG BUY,88.0,88.0,80.0,100.0,1.0,,[],strata-rules-0.4.0,True,True,OK,RISK-ON
@@ -216,7 +217,7 @@ HYUNDAI,Hyundai Motor India Ltd.,Automobile and Auto Components,1964.0,0.3064351
 ICICIAMC,ICICI Prudential Asset Management Company Ltd.,Financial Services,2870.699951171875,-1.816133003949183,2026-12-03,SELL,40.0,40.0,0.0,100.0,4.0,,"['ADX below 15 suggests a weak or choppy trend.', 'Combined heuristic score is below the current entry threshold.']",strata-rules-0.4.0,True,True,OK,RISK-ON
 ICICIBANK,ICICI Bank Ltd.,Financial Services,1643.0,-0.424242424242427,2026-12-03,BUY,88.0,88.0,80.0,100.0,1.0,Relative Strength Leader,[],strata-rules-0.4.0,True,True,OK,RISK-ON
 ICICIGI,ICICI Lombard General Insurance Company Ltd.,Financial Services,1700.0,0.6155317568855789,2026-12-03,BUY,76.0,76.0,60.0,100.0,2.0,,[],strata-rules-0.4.0,True,True,OK,RISK-ON
-ICICIPRULI,ICICI Prudential Life Insurance Company Ltd.,Financial Services,488.8999938964844,-0.6704628664573886,2026-12-02,DATA BLOCKED,,88.0,80.0,100.0,0.0,Trend Continuation,[],strata-rules-0.4.0,True,True,BLOCKED,RISK-ON
+ICICIPRULI,ICICI Prudential Life Insurance Company Ltd.,Financial Services,478.5,-2.1272231594026914,2026-12-03,STRONG BUY,88.0,88.0,80.0,100.0,0.0,Trend Continuation,[],strata-rules-0.4.0,True,True,OK,RISK-ON
 IDBI,IDBI Bank Ltd.,Financial Services,75.30999755859375,-0.7381114639718578,2026-12-03,STRONG SELL,8.0,8.0,0.0,20.0,5.0,,"['ADX below 15 suggests a weak or choppy trend.', 'Combined heuristic score is below the current entry threshold.']",strata-rules-0.4.0,True,True,OK,RISK-ON
 IDEA,Vodafone Idea Ltd.,Telecommunication,11.899999618530273,2.2336706833231856,2026-12-03,STRONG SELL,16.0,16.0,0.0,40.0,4.0,,['Combined heuristic score is below the current entry threshold.'],strata-rules-0.4.0,True,True,OK,RISK-ON
 IDFCFIRSTB,IDFC First Bank Ltd.,Financial Services,85.43000030517578,-2.466030509217465,2026-12-03,BUY,81.3,81.3,100.0,53.333333333333336,0.0,Trend Continuation,[],strata-rules-0.4.0,True,True,OK,RISK-ON
