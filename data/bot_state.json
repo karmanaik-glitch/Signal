@@ -10,7 +10,7 @@
     "atr_stop_mult": 3.0,
     "cooldown_days": 14
   },
-  "cash": 187371.26581674212,
+  "cash": 86506.74264584368,
   "positions": {
     "ICICIBANK": {
       "symbol": "ICICIBANK",
@@ -44,7 +44,7 @@
       "atr": 43.728550502232146,
       "market_value": 106860.0,
       "unrealised_pnl": 8591.856,
-      "weight_pct": 10.58
+      "weight_pct": 10.57
     },
     "FEDERALBNK": {
       "symbol": "FEDERALBNK",
@@ -56,12 +56,12 @@
       "entry_signal": "STRONG BUY",
       "market_segment": "CASH_EQUITY",
       "industry": "Financial Services",
-      "last_price": 349.0,
+      "last_price": 358.5,
       "peak_price": 377.6000061035156,
       "atr": 11.317855834960938,
-      "market_value": 55840.0,
-      "unrealised_pnl": 802.14595703125,
-      "weight_pct": 5.53
+      "market_value": 57360.0,
+      "unrealised_pnl": 2322.14595703125,
+      "weight_pct": 5.67
     },
     "INDIANB": {
       "symbol": "INDIANB",
@@ -95,7 +95,7 @@
       "atr": 39.678597586495535,
       "market_value": 101892.5,
       "unrealised_pnl": 2478.068,
-      "weight_pct": 10.09
+      "weight_pct": 10.08
     },
     "GAIL": {
       "symbol": "GAIL",
@@ -175,12 +175,12 @@
       "entry_signal": "STRONG BUY",
       "market_segment": "CASH_EQUITY",
       "industry": "Capital Goods",
-      "last_price": 1322.199951171875,
+      "last_price": 1343.300048828125,
       "peak_price": 1343.4000244140625,
       "atr": 39.614283970424104,
-      "market_value": 109742.59594726562,
-      "unrealised_pnl": 10858.221947265625,
-      "weight_pct": 10.86
+      "market_value": 111493.90405273438,
+      "unrealised_pnl": 12609.530052734375,
+      "weight_pct": 11.03
     },
     "ABBOTINDIA": {
       "symbol": "ABBOTINDIA",
@@ -192,12 +192,12 @@
       "entry_signal": "STRONG BUY",
       "market_segment": "CASH_EQUITY",
       "industry": "Healthcare",
-      "last_price": 28470.0,
+      "last_price": 27575.0,
       "peak_price": 28470.0,
       "atr": 733.9285714285714,
-      "market_value": 28470.0,
-      "unrealised_pnl": 1616.4,
-      "weight_pct": 2.82
+      "market_value": 27575.0,
+      "unrealised_pnl": 721.4,
+      "weight_pct": 2.73
     },
     "EICHERMOT": {
       "symbol": "EICHERMOT",
@@ -209,12 +209,29 @@
       "entry_signal": "STRONG BUY",
       "market_segment": "CASH_EQUITY",
       "industry": "Automobile and Auto Components",
-      "last_price": 8172.0,
+      "last_price": 8110.0,
       "peak_price": 8172.0,
       "atr": 213.21428571428572,
-      "market_value": 98064.0,
-      "unrealised_pnl": 669.6,
-      "weight_pct": 9.71
+      "market_value": 97320.0,
+      "unrealised_pnl": -74.4,
+      "weight_pct": 9.63
+    },
+    "DEEPAKFERT": {
+      "symbol": "DEEPAKFERT",
+      "quantity": 66,
+      "entry_price": 1525.199951171875,
+      "entry_date": "2026-12-07",
+      "entry_fee": 201.3263935546875,
+      "entry_signal_date": "2026-12-03",
+      "entry_signal": "STRONG BUY",
+      "market_segment": "CASH_EQUITY",
+      "industry": "Chemicals",
+      "last_price": 1512.0,
+      "peak_price": 1525.199951171875,
+      "atr": 60.79286411830357,
+      "market_value": 99792.0,
+      "unrealised_pnl": -1072.5231708984375,
+      "weight_pct": 9.87
     }
   },
   "pending_orders": [
@@ -805,14 +822,18 @@
       "symbol": "DEEPAKFERT",
       "side": "BUY",
       "signal_date": "2026-12-03",
-      "status": "waiting_for_valid_open",
+      "status": "filled",
       "signal": "STRONG BUY",
       "signal_score": 100.0,
       "ruleset_version": "strata-rules-0.4.0",
       "market_segment": "CASH_EQUITY",
       "industry": "Chemicals",
       "reference_close": 1512.800048828125,
-      "atr": 60.79286411830357
+      "atr": 60.79286411830357,
+      "fill_date": "2026-12-07",
+      "fill_price": 1525.199951171875,
+      "quantity": 66,
+      "fees": 201.3263935546875
     },
     {
       "id": "2026-12-07:DEEPAKNTR:BUY",
@@ -1218,10 +1239,10 @@
     },
     {
       "date": "2026-12-07",
-      "cash": 187371.27,
-      "invested": 822841.37,
-      "equity": 1010212.63,
-      "drawdown_pct": -2.081
+      "cash": 86506.74,
+      "invested": 924265.67,
+      "equity": 1010772.42,
+      "drawdown_pct": -2.026
     }
   ],
   "processed_signal_dates": [
@@ -1252,5 +1273,5 @@
     "2026-12-07"
   ],
   "created_at": "2026-10-25T19:07:20.190465+00:00",
-  "last_updated": "2026-12-08T02:35:55.648618+00:00"
+  "last_updated": "2026-12-08T23:47:57.722075+00:00"
 }
