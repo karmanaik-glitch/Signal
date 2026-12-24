@@ -1,13 +1,13 @@
 {
   "status": "PARTIAL",
-  "exchange_date": "2026-12-22",
-  "pipeline_run_id": "51416768583",
+  "exchange_date": "2026-12-23",
+  "pipeline_run_id": "51650759972",
   "expected": 501,
   "price_histories": 499,
   "signal_rows": 499,
   "ruleset_version": "strata-rules-0.4.0",
-  "started_at": "2026-12-23T19:17:45.697655+00:00",
-  "finished_at": "2026-12-23T19:19:34.125660+00:00",
-  "fundamentals_cache_hits": 501,
+  "started_at": "2026-12-24T19:14:19.933099+00:00",
+  "finished_at": "2026-12-24T19:17:07.519504+00:00",
+  "fundamentals_cache_hits": 0,
   "fundamentals_errors": 0
 }
