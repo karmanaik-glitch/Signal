@@ -22,12 +22,12 @@
       "entry_signal": "STRONG BUY",
       "market_segment": "CASH_EQUITY",
       "industry": "Financial Services",
-      "last_price": 1632.0999755859375,
+      "last_price": 1630.0,
       "peak_price": 1685.0999755859375,
-      "atr": 27.721444266183035,
-      "market_value": 115879.09826660156,
-      "unrealised_pnl": 16692.925340332033,
-      "weight_pct": 11.62
+      "atr": 26.300013950892858,
+      "market_value": 115730.0,
+      "unrealised_pnl": 16543.82707373047,
+      "weight_pct": 11.79
     },
     "ANGELONE": {
       "symbol": "ANGELONE",
@@ -39,12 +39,12 @@
       "entry_signal": "STRONG BUY",
       "market_segment": "CASH_EQUITY",
       "industry": "Financial Services",
-      "last_price": 379.0,
+      "last_price": 375.6499938964844,
       "peak_price": 402.70001220703125,
-      "atr": 14.553571428571429,
-      "market_value": 112563.0,
-      "unrealised_pnl": 20189.82421636963,
-      "weight_pct": 11.29
+      "atr": 14.403573172433036,
+      "market_value": 111568.04818725586,
+      "unrealised_pnl": 19194.87240362549,
+      "weight_pct": 11.37
     },
     "BALKRISIND": {
       "symbol": "BALKRISIND",
@@ -56,12 +56,12 @@
       "entry_signal": "STRONG BUY",
       "market_segment": "CASH_EQUITY",
       "industry": "Automobile and Auto Components",
-      "last_price": 2319.39990234375,
+      "last_price": 2267.300048828125,
       "peak_price": 2435.0,
-      "atr": 61.7071533203125,
-      "market_value": 88137.1962890625,
-      "unrealised_pnl": -541.8077109375,
-      "weight_pct": 8.84
+      "atr": 61.857142857142854,
+      "market_value": 86157.40185546875,
+      "unrealised_pnl": -2521.60214453125,
+      "weight_pct": 8.78
     },
     "ACE": {
       "symbol": "ACE",
@@ -73,12 +73,12 @@
       "entry_signal": "STRONG BUY",
       "market_segment": "CASH_EQUITY",
       "industry": "Capital Goods",
-      "last_price": 1327.300048828125,
+      "last_price": 1323.199951171875,
       "peak_price": 1380.9000244140625,
-      "atr": 43.38572474888393,
-      "market_value": 110165.90405273438,
-      "unrealised_pnl": 11281.530052734375,
-      "weight_pct": 11.05
+      "atr": 43.814296177455354,
+      "market_value": 109825.59594726562,
+      "unrealised_pnl": 10941.221947265625,
+      "weight_pct": 11.19
     },
     "EICHERMOT": {
       "symbol": "EICHERMOT",
@@ -90,12 +90,12 @@
       "entry_signal": "STRONG BUY",
       "market_segment": "CASH_EQUITY",
       "industry": "Automobile and Auto Components",
-      "last_price": 8404.0,
+      "last_price": 8335.0,
       "peak_price": 8460.0,
-      "atr": 151.39285714285714,
-      "market_value": 100848.0,
-      "unrealised_pnl": 3453.6,
-      "weight_pct": 10.11
+      "atr": 149.60714285714286,
+      "market_value": 100020.0,
+      "unrealised_pnl": 2625.6,
+      "weight_pct": 10.19
     },
     "DEEPAKNTR": {
       "symbol": "DEEPAKNTR",
@@ -107,12 +107,12 @@
       "entry_signal": "STRONG BUY",
       "market_segment": "CASH_EQUITY",
       "industry": "Chemicals",
-      "last_price": 1604.699951171875,
+      "last_price": 1570.0999755859375,
       "peak_price": 1646.5999755859375,
-      "atr": 42.292855398995535,
-      "market_value": 85049.09741210938,
-      "unrealised_pnl": -1088.834587890625,
-      "weight_pct": 8.53
+      "atr": 43.30714634486607,
+      "market_value": 83215.29870605469,
+      "unrealised_pnl": -2922.6332939453123,
+      "weight_pct": 8.48
     },
     "360ONE": {
       "symbol": "360ONE",
@@ -124,12 +124,12 @@
       "entry_signal": "STRONG BUY",
       "market_segment": "CASH_EQUITY",
       "industry": "Financial Services",
-      "last_price": 1262.0,
+      "last_price": 1233.699951171875,
       "peak_price": 1283.300048828125,
-      "atr": 35.842886788504465,
-      "market_value": 16406.0,
-      "unrealised_pnl": -310.26643603515623,
-      "weight_pct": 1.65
+      "atr": 34.921456473214285,
+      "market_value": 16038.099365234375,
+      "unrealised_pnl": -678.1670708007813,
+      "weight_pct": 1.63
     },
     "COFORGE": {
       "symbol": "COFORGE",
@@ -141,12 +141,12 @@
       "entry_signal": "STRONG BUY",
       "market_segment": "CASH_EQUITY",
       "industry": "Information Technology",
-      "last_price": 2288.0,
+      "last_price": 2180.0,
       "peak_price": 2330.0,
-      "atr": 65.94283621651786,
-      "market_value": 98384.0,
-      "unrealised_pnl": 61.74799999999999,
-      "weight_pct": 9.87
+      "atr": 69.5714111328125,
+      "market_value": 93740.0,
+      "unrealised_pnl": -4582.252,
+      "weight_pct": 9.55
     },
     "ENDURANCE": {
       "symbol": "ENDURANCE",
@@ -158,12 +158,12 @@
       "entry_signal": "STRONG BUY",
       "market_segment": "CASH_EQUITY",
       "industry": "Automobile and Auto Components",
-      "last_price": 2910.60009765625,
+      "last_price": 2856.699951171875,
       "peak_price": 3022.300048828125,
-      "atr": 109.7071533203125,
-      "market_value": 49480.20166015625,
-      "unrealised_pnl": 4679.076596679687,
-      "weight_pct": 4.96
+      "atr": 112.95002092633929,
+      "market_value": 48563.899169921875,
+      "unrealised_pnl": 3762.7741064453126,
+      "weight_pct": 4.95
     },
     "AJANTPHARM": {
       "symbol": "AJANTPHARM",
@@ -175,12 +175,12 @@
       "entry_signal": "STRONG BUY",
       "market_segment": "CASH_EQUITY",
       "industry": "Healthcare",
-      "last_price": 3331.699951171875,
+      "last_price": 3312.800048828125,
       "peak_price": 3371.39990234375,
-      "atr": 78.62142508370536,
-      "market_value": 96619.29858398438,
-      "unrealised_pnl": -1346.8397783203125,
-      "weight_pct": 9.69
+      "atr": 74.52143205915179,
+      "market_value": 96071.20141601562,
+      "unrealised_pnl": -1894.9369462890625,
+      "weight_pct": 9.79
     },
     "FSL": {
       "symbol": "FSL",
@@ -192,12 +192,12 @@
       "entry_signal": "STRONG BUY",
       "market_segment": "CASH_EQUITY",
       "industry": "Services",
-      "last_price": 300.45001220703125,
+      "last_price": 292.8999938964844,
       "peak_price": 304.8999938964844,
-      "atr": 8.575003487723214,
-      "market_value": 95543.10388183594,
-      "unrealised_pnl": 525.8447922363281,
-      "weight_pct": 9.58
+      "atr": 8.6107177734375,
+      "market_value": 93142.19805908203,
+      "unrealised_pnl": -1875.061030517578,
+      "weight_pct": 9.49
     },
     "GRANULES": {
       "symbol": "GRANULES",
@@ -209,81 +209,15 @@
       "entry_signal": "STRONG BUY",
       "market_segment": "CASH_EQUITY",
       "industry": "Healthcare",
-      "last_price": 862.2999877929688,
+      "last_price": 844.5999755859375,
       "peak_price": 862.2999877929688,
-      "atr": 24.714285714285715,
-      "market_value": 27593.599609375,
-      "unrealised_pnl": 329.58080078125,
-      "weight_pct": 2.77
+      "atr": 24.935716901506698,
+      "market_value": 27027.19921875,
+      "unrealised_pnl": -236.81958984375,
+      "weight_pct": 2.75
     }
   },
   "pending_orders": [
-    {
-      "id": "2026-11-23:TARIL:SELL",
-      "symbol": "TARIL",
-      "side": "SELL",
-      "signal_date": "2026-11-23",
-      "status": "filled",
-      "signal": "SELL",
-      "signal_score": 40.0,
-      "ruleset_version": "strata-rules-0.4.0",
-      "market_segment": "CASH_EQUITY",
-      "industry": "Capital Goods",
-      "reference_close": 289.45001220703125,
-      "atr": 10.153573172433036,
-      "fill_date": "2026-11-25",
-      "fill_price": 292.5,
-      "quantity": 317,
-      "fees": 185.445
-    },
-    {
-      "id": "2026-11-23:360ONE:BUY",
-      "symbol": "360ONE",
-      "side": "BUY",
-      "signal_date": "2026-11-23",
-      "status": "rejected_insufficient_cash",
-      "signal": "STRONG BUY",
-      "signal_score": 100.0,
-      "ruleset_version": "strata-rules-0.4.0",
-      "market_segment": "CASH_EQUITY",
-      "industry": "Financial Services",
-      "reference_close": 1201.1500244140625,
-      "atr": 37.792837960379465,
-      "resolved_date": "2026-11-25"
-    },
-    {
-      "id": "2026-11-23:ACE:BUY",
-      "symbol": "ACE",
-      "side": "BUY",
-      "signal_date": "2026-11-23",
-      "status": "filled",
-      "signal": "STRONG BUY",
-      "signal_score": 100.0,
-      "ruleset_version": "strata-rules-0.4.0",
-      "market_segment": "CASH_EQUITY",
-      "industry": "Capital Goods",
-      "reference_close": 1187.449951171875,
-      "atr": 43.739292689732146,
-      "fill_date": "2026-11-25",
-      "fill_price": 1189.0,
-      "quantity": 83,
-      "fees": 197.374
-    },
-    {
-      "id": "2026-11-23:AXISBANK:BUY",
-      "symbol": "AXISBANK",
-      "side": "BUY",
-      "signal_date": "2026-11-23",
-      "status": "rejected_insufficient_cash",
-      "signal": "STRONG BUY",
-      "signal_score": 100.0,
-      "ruleset_version": "strata-rules-0.4.0",
-      "market_segment": "CASH_EQUITY",
-      "industry": "Financial Services",
-      "reference_close": 1388.5999755859375,
-      "atr": 37.14286586216518,
-      "resolved_date": "2026-11-25"
-    },
     {
       "id": "2026-11-25:360ONE:BUY",
       "symbol": "360ONE",
@@ -964,42 +898,87 @@
       "symbol": "ECLERX",
       "side": "BUY",
       "signal_date": "2026-12-23",
-      "status": "pending_next_open",
+      "status": "rejected_insufficient_cash",
       "signal": "STRONG BUY",
       "signal_score": 100.0,
       "ruleset_version": "strata-rules-0.4.0",
       "market_segment": "CASH_EQUITY",
       "industry": "Services",
       "reference_close": 1659.300048828125,
-      "atr": 47.835702078683035
+      "atr": 47.835702078683035,
+      "resolved_date": "2026-12-24"
     },
     {
       "id": "2026-12-23:SHRIPISTON:BUY",
       "symbol": "SHRIPISTON",
       "side": "BUY",
       "signal_date": "2026-12-23",
-      "status": "pending_next_open",
+      "status": "rejected_insufficient_cash",
       "signal": "STRONG BUY",
       "signal_score": 100.0,
       "ruleset_version": "strata-rules-0.4.0",
       "market_segment": "CASH_EQUITY",
       "industry": "Automobile and Auto Components",
       "reference_close": 4504.10009765625,
-      "atr": 167.07861328125
+      "atr": 167.07861328125,
+      "resolved_date": "2026-12-24"
     },
     {
       "id": "2026-12-23:HONASA:BUY",
       "symbol": "HONASA",
       "side": "BUY",
       "signal_date": "2026-12-23",
-      "status": "pending_next_open",
+      "status": "rejected_insufficient_cash",
       "signal": "STRONG BUY",
       "signal_score": 94.0,
       "ruleset_version": "strata-rules-0.4.0",
       "market_segment": "CASH_EQUITY",
       "industry": "Fast Moving Consumer Goods",
       "reference_close": 576.3499755859375,
-      "atr": 21.675013950892858
+      "atr": 21.675013950892858,
+      "resolved_date": "2026-12-24"
+    },
+    {
+      "id": "2026-12-24:BLS:BUY",
+      "symbol": "BLS",
+      "side": "BUY",
+      "signal_date": "2026-12-24",
+      "status": "pending_next_open",
+      "signal": "STRONG BUY",
+      "signal_score": 100.0,
+      "ruleset_version": "strata-rules-0.4.0",
+      "market_segment": "CASH_EQUITY",
+      "industry": "Consumer Services",
+      "reference_close": 276.4700012207031,
+      "atr": 15.787858145577568
+    },
+    {
+      "id": "2026-12-24:BOSCHLTD:BUY",
+      "symbol": "BOSCHLTD",
+      "side": "BUY",
+      "signal_date": "2026-12-24",
+      "status": "pending_next_open",
+      "signal": "STRONG BUY",
+      "signal_score": 100.0,
+      "ruleset_version": "strata-rules-0.4.0",
+      "market_segment": "CASH_EQUITY",
+      "industry": "Automobile and Auto Components",
+      "reference_close": 2900.0,
+      "atr": 135.03571428571428
+    },
+    {
+      "id": "2026-12-24:SHRIPISTON:BUY",
+      "symbol": "SHRIPISTON",
+      "side": "BUY",
+      "signal_date": "2026-12-24",
+      "status": "pending_next_open",
+      "signal": "STRONG BUY",
+      "signal_score": 100.0,
+      "ruleset_version": "strata-rules-0.4.0",
+      "market_segment": "CASH_EQUITY",
+      "industry": "Automobile and Auto Components",
+      "reference_close": 4530.10009765625,
+      "atr": 169.24288504464286
     }
   ],
   "trades": [
@@ -1651,6 +1630,13 @@
       "invested": 996668.5,
       "equity": 997089.66,
       "drawdown_pct": -3.353
+    },
+    {
+      "date": "2026-12-24",
+      "cash": 421.16,
+      "invested": 981098.94,
+      "equity": 981520.1,
+      "drawdown_pct": -4.862
     }
   ],
   "processed_signal_dates": [
@@ -1688,8 +1674,9 @@
     "2026-12-18",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "created_at": "2026-10-25T19:07:20.190465+00:00",
-  "last_updated": "2026-12-24T19:16:25.813206+00:00"
+  "last_updated": "2026-12-25T19:00:30.984858+00:00"
 }
